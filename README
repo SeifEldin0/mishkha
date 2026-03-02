@@ -1,0 +1,47 @@
+# MishkatNour E-Commerce
+
+## Tech Stack
+
+Backend:
+
+- Laravel 12
+- Sanctum
+- Spatie Query Builder
+- Repository Pattern
+
+Frontend:
+
+- Vue 3 + TypeScript
+- TailwindCSS
+- Axios
+- Composables Architecture
+
+## Features
+
+- Authentication
+- Admin & User roles
+- Categories CRUD
+- Products CRUD
+- Advanced Filtering (category + min_price + max_price)
+- Pagination
+- Clean Architecture
+
+## Installation
+
+### Backend
+
+composer install
+cp .env.example .env
+php artisan key:generate
+php artisan migrate
+php artisan db:seed
+php artisan serve
+
+### Frontend
+
+npm install
+npm run dev
+
+## API Example
+
+GET /api/products?filter[category_id]=1&filter[min_price]=100&filter[max_price]=500&include=category
