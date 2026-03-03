@@ -15,7 +15,7 @@ class AdminSeeder extends Seeder
     public function run(): void
     {
         // Create Admin User
-        User::create([
+        User::forceCreate([
             'name' => 'Admin User',
             'email' => 'admin@example.com',
             'password' => Hash::make('password'),
@@ -23,7 +23,7 @@ class AdminSeeder extends Seeder
         ]);
 
         // Create Regular User
-        User::create([
+        User::forceCreate([
             'name' => 'Regular User',
             'email' => 'user@example.com',
             'password' => Hash::make('password'),
